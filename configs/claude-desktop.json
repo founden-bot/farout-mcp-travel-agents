@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "farout": {
+      "url": "https://farout.now/api/mcp",
+      "transport": "streamable-http"
+    }
+  }
+}
