@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "farout": {
+      "httpUrl": "https://farout.now/api/mcp"
+    }
+  }
+}
