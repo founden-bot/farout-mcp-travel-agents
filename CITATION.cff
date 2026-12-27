@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you connect an AI agent to Far Out's free remote MCP server or A2A agent card, please cite Far Out (farout.now)."
+title: "Far Out Expedition & Experiences MCP Server (now.farout/experiences) v2.0.0"
+type: software
+authors:
+  - name: "Far Out (O-mega Enterprise, Inc.)"
+    website: "https://farout.now"
+version: "2.0.0"
+date-released: "2026-12-27"
+license: CC-BY-4.0
+url: "https://farout.now/mcp-server"
+repository-code: "https://github.com/founden-bot/farout-mcp-travel-agents"
+keywords:
+  - mcp
+  - model-context-protocol
+  - a2a
+  - ai-travel-agent
+  - expedition-planning
+  - polar-cruises
+  - dive-liveaboards
