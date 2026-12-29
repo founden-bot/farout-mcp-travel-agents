@@ -1,25 +1,38 @@
-# Far Out 2027 Wave Season Expedition, Polar Cruise & Dive Liveaboard Open Dataset (CC BY 4.0)
+# Far Out guided departures
 
-> Verified 2027 pricing, operator comparison tables, permit cutoffs, solo single-supplement benchmarks, and WGS84 GPX 1.1 trek waypoints from Far Out (https://farout.now).
+> For guided trips, call find_experiences with group_trip, date_from and party_size. For day tours, use find_expedition_departures with route, window and party_size. Pass the exact day as YYYY-MM-DD. Preserve the full booking_comparison_url, including its fragment, so the traveler can check the same offer.
 
-## Primary Live Endpoints on farout.now
-- Live AI Summary: https://farout.now/llms.txt
-- Full Machine-Readable Index: https://farout.now/llms-full.txt
-- Free Remote MCP Server (21 tools, Streamable HTTP, no auth): https://farout.now/mcp
-- A2A Agent Card (v2.0.0, 21 skills): https://farout.now/.well-known/agent-card.json
-- OpenAPI Spec: https://farout.now/openapi.json
+## Read-only tools
 
-## High-Intent 2027 Wave Season Comparison Pages
-- Antarctica 2027 Small-Ship Cruises & Last-Minute Deals: https://farout.now/routes/antarctica-expedition-last-minute-deals
-- Svalbard & High Arctic 2027 Polar Expeditions: https://farout.now/routes/svalbard-arctic-expedition
-- Galapagos 2027 Liveaboard & Diving Cost Guide: https://farout.now/routes/galapagos-liveaboard-diving-cost
-- Solo Dive Boats & Liveaboard Berths (Zero Single Supplement): https://farout.now/solo/dive-boats
-- Raja Ampat 10-Night Liveaboard (USD 6,040): https://farout.now/experiences/raja-ampat-10-nights-indo-master-liveaboard
-- Komodo 10-Night Liveaboard (USD 5,650): https://farout.now/experiences/komodo-10-nights-indo-master-liveaboard
-- Banda Sea Liveaboard (USD 4,522): https://farout.now/experiences/banda-sea-indo-master-liveaboard
-- 58-Destination Live Operator Hubs: https://farout.now/expeditions/operators
-- Free CC BY 4.0 WGS84 GPX 1.1 Route Packs: https://farout.now/gpx
-- European 2027 Expedition Hubs: https://farout.now/de/expeditionen/2027 | https://farout.now/nl/expedities/2027 | https://farout.now/fr/expeditions/2027 | https://farout.now/es/expediciones/2027
+- MCP endpoint (Streamable HTTP, no key): https://farout.now/api/mcp
+- Schema and examples: https://farout.now/mcp-server
+- Current travel index: https://farout.now/llms.txt
+- Group search: https://farout.now/group-trips?party=4&utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27
+
+## Examples
+
+These searches returned offers on 29 December 2026. Each link reopens the date and group size. The results can change. Confirm the price, room plan and remaining places with the seller.
+
+- [Everest Base Camp · 6 Mar 2027 · 4 adults](https://farout.now/group-trips?party=4&trip=everest-base-camp&date=2027-03-06&utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27): Check whether both treks accept everyone’s age. The Intrepid itinerary is for 18 to 35s. G Adventures also leaves Kathmandu that day.
+- [Serengeti camping safari · 20 Feb 2027 · 4 adults](https://farout.now/group-trips?party=4&trip=serengeti-safari&date=2027-02-20&utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27): Which airport fits? The six-day trip starts in Arusha. The eight-day trip starts in Nairobi, in another country.
+- [Kilimanjaro · 18 Feb 2027 · 4 adults](https://farout.now/group-trips?party=4&trip=kilimanjaro&date=2027-02-18&utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27): Find the ten-day Explore! Lemosho departure from Moshi. Separate it from climbs that start for whoever books.
+- [Torres del Paine · 7 Feb 2027 · 4 adults](https://farout.now/group-trips?party=4&trip=torres-del-paine&date=2027-02-07&utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27): Find the full O circuit from Puerto Natales. A day hike to the towers is a different trip.
+- [Finnish Lapland · 15 Feb 2027 · 4 adults](https://farout.now/group-trips?party=4&trip=lapland-winter&date=2027-02-15&utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27): Check the start town before buying a flight to the Arctic. The six-day tour starts in Helsinki.
+- [Tromsø snowmobiles · 13 Feb 2027 · 4 adults](https://farout.now/group-trips?party=4&trip=tromso-snowmobile-tour&date=2027-02-13&utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27): Compare pickup times and how many people share a machine. One listing requires confirmation.
+- [Fajardo night kayaking · 1 Feb 2027 · 6 adults](https://farout.now/group-trips?party=6&trip=fajardo-bio-bay-night-kayak&date=2027-02-01&utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27): Check whether all six can pick the same time. Two sessions on one night cannot be combined.
+- [La Paz whale sharks · 5 Feb 2027 · 4 adults](https://farout.now/group-trips?party=4&trip=la-paz-whale-shark-snorkel&date=2027-02-05&utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27): Keep the peso and US dollar prices separate. The trips also differ by an hour.
+- [Perito Moreno glacier trek · 4 Feb 2027 · 4 adults](https://farout.now/group-trips?party=4&trip=perito-moreno-minitrekking-el-calafate&date=2027-02-04&utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27): Check pickup in El Calafate and glacier time. A longer day can include a longer transfer.
+
+## Custom dates by request
+
+- [Kwesa Tours, an eight-day private Lemosho climb](https://farout.now/experiences/kilimanjaro-lemosho-8-days-kwesa-tours?utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27)
+- [Discovery World Trekking, a 14-day Everest Base Camp trek](https://farout.now/experiences/everest-base-camp-trek-14-days-discovery-world-trekking?utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27)
+
+## Route data
+
+- Expedition operators: https://farout.now/expeditions/operators
+- GPX routes: https://farout.now/gpx
+- Shared liveaboard berths: https://farout.now/solo/dive-boats
 
 ## Open Data Files (CC BY 4.0)
 - Polar Expeditions JSON: https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/polar-expeditions-2027.json

@@ -3,37 +3,54 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Far Out Zero-Auth MCP Server, A2A Agent Card &amp; OpenAPI for Claude, Cursor, Windsurf, Gemini CLI &amp; Perplexity</title>
-  <meta name="description" content="Connect Claude Desktop, Claude Code, Cursor, Windsurf, Gemini CLI, Cline, and A2A travel agents to Far Out's 21 read-only MCP tools for live 2027 expedition, dive liveaboard, permit, and GPX comparisons." />
+  <title>Group trip dates and prices with Far Out’s travel tools</title>
+  <meta name="description" content="Compare treks, safaris and day trips by departure date and group size with nine worked examples and a read-only MCP connector." />
   <link rel="canonical" href="https://founden-bot.github.io/farout-mcp-travel-agents/" />
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 960px; margin: 0 auto; padding: 28px 18px; line-height: 1.55; color: #18181b; background: #ffffff; }
-    pre { background: #f4f4f5; padding: 14px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
-    a { color: #0f4c81; }
+    body { font: 1.05rem/1.6 system-ui, sans-serif; max-width: 44rem; margin: auto; padding: 2rem 1rem; color: #141414; background: white; overflow-wrap: anywhere }
+    h1, h2 { line-height: 1.18; letter-spacing: -.025em; text-wrap: balance }
+    h2 { margin-top: 2.4rem }
+    ol {padding-left: 1.5rem}
+    li { margin-bottom: .85rem }
+    pre { background: #f5f5f5; padding: 1rem; border-radius: .75rem; white-space: pre-wrap; font-size: .9rem }
+    a { color: inherit; text-underline-offset: .16em }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px }
+    small {color: #525252}
   </style>
 </head>
-<body>
-  <p><a href="./index.html">Dataset Home</a> | <a href="./polar-liveaboards-2027.html">Polar &amp; Dive Liveaboards 2027</a> | <a href="./gpx.html">2027 GPX Route Packs</a> | <a href="https://farout.now/mcp-server">FarOut MCP Docs</a></p>
-  <h1>Connecting Non-ChatGPT AI Assistants to Far Out (21 Read-Only Tools, Zero Auth)</h1>
-  <p><a href="https://farout.now">Far Out</a> exposes live 2027 expedition prices, 58 destination operator hubs, 678 extreme experiences, Coralbound dive liveaboards, permit windows, mandatory evacuation cover rules, and 8 WGS84 GPX trek packs through four open machine-readable endpoints:</p>
+<body><main>
+  <nav><a href="https://farout.now/group-trips?party=4&amp;utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Far Out</a> · <a href="#examples">Trip examples</a> · <a href="#connect">Connect an assistant</a></nav>
+  <h1>Can we all leave on the same day?</h1>
+  <p>Four friends can all get a quote for the same day and still end up on different tours. Check one departure for the whole party, then compare the start town, age limits and total.</p>
+  <strong><a href="https://farout.now/group-trips?party=4&amp;utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Find dates for your group</a></strong>
+  <h2 id="examples">Nine searches to try</h2>
+  <p>These searches returned offers on 29 December 2026. Each link reopens the date and group size. The results can change. Confirm the price, room plan and remaining places with the seller.</p>
+  <ol>
+    <li><strong><a href="https://farout.now/group-trips?party=4&amp;trip=everest-base-camp&amp;date=2027-03-06&amp;utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Everest Base Camp · 6 Mar 2027 · 4 adults</a></strong><br>Check whether both treks accept everyone’s age. The Intrepid itinerary is for 18 to 35s. G Adventures also leaves Kathmandu that day.</li>
+    <li><strong><a href="https://farout.now/group-trips?party=4&amp;trip=serengeti-safari&amp;date=2027-02-20&amp;utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Serengeti camping safari · 20 Feb 2027 · 4 adults</a></strong><br>Which airport fits? The six-day trip starts in Arusha. The eight-day trip starts in Nairobi, in another country.</li>
+    <li><strong><a href="https://farout.now/group-trips?party=4&amp;trip=kilimanjaro&amp;date=2027-02-18&amp;utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Kilimanjaro · 18 Feb 2027 · 4 adults</a></strong><br>Find the ten-day Explore! Lemosho departure from Moshi. Separate it from climbs that start for whoever books.</li>
+    <li><strong><a href="https://farout.now/group-trips?party=4&amp;trip=torres-del-paine&amp;date=2027-02-07&amp;utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Torres del Paine · 7 Feb 2027 · 4 adults</a></strong><br>Find the full O circuit from Puerto Natales. A day hike to the towers is a different trip.</li>
+    <li><strong><a href="https://farout.now/group-trips?party=4&amp;trip=lapland-winter&amp;date=2027-02-15&amp;utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Finnish Lapland · 15 Feb 2027 · 4 adults</a></strong><br>Check the start town before buying a flight to the Arctic. The six-day tour starts in Helsinki.</li>
+    <li><strong><a href="https://farout.now/group-trips?party=4&amp;trip=tromso-snowmobile-tour&amp;date=2027-02-13&amp;utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Tromsø snowmobiles · 13 Feb 2027 · 4 adults</a></strong><br>Compare pickup times and how many people share a machine. One listing requires confirmation.</li>
+    <li><strong><a href="https://farout.now/group-trips?party=6&amp;trip=fajardo-bio-bay-night-kayak&amp;date=2027-02-01&amp;utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Fajardo night kayaking · 1 Feb 2027 · 6 adults</a></strong><br>Check whether all six can pick the same time. Two sessions on one night cannot be combined.</li>
+    <li><strong><a href="https://farout.now/group-trips?party=4&amp;trip=la-paz-whale-shark-snorkel&amp;date=2027-02-05&amp;utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">La Paz whale sharks · 5 Feb 2027 · 4 adults</a></strong><br>Keep the peso and US dollar prices separate. The trips also differ by an hour.</li>
+    <li><strong><a href="https://farout.now/group-trips?party=4&amp;trip=perito-moreno-minitrekking-el-calafate&amp;date=2027-02-04&amp;utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Perito Moreno glacier trek · 4 Feb 2027 · 4 adults</a></strong><br>Check pickup in El Calafate and glacier time. A longer day can include a longer transfer.</li>
+  </ol>
+  <p>For a group that wants to set its own dates, ask these operators about availability. The itineraries differ from the scheduled trips above.</p>
   <ul>
-    <li><strong>Streamable HTTP MCP Endpoint (Official MCP Registry <code>now.farout/experiences</code> v2.0.0):</strong> <code>https://farout.now/api/mcp</code> (no API key, read-only)</li>
-    <li><strong>A2A Agent Card:</strong> <a href="https://farout.now/.well-known/agent-card.json">https://farout.now/.well-known/agent-card.json</a></li>
-    <li><strong>MCP Discovery Manifest:</strong> <a href="https://farout.now/.well-known/mcp.json">https://farout.now/.well-known/mcp.json</a></li>
-    <li><strong>OpenAPI 3.1 Specification:</strong> <a href="https://farout.now/openapi.json">https://farout.now/openapi.json</a></li>
-    <li><strong>AI Context Files:</strong> <a href="https://farout.now/llms.txt">https://farout.now/llms.txt</a> and <a href="https://farout.now/llms-full.txt">https://farout.now/llms-full.txt</a></li>
+    <li><a href="https://farout.now/experiences/kilimanjaro-lemosho-8-days-kwesa-tours?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Kwesa Tours, an eight-day private Lemosho climb</a></li>
+    <li><a href="https://farout.now/experiences/everest-base-camp-trek-14-days-discovery-world-trekking?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=wave-groups-27">Discovery World Trekking, a 14-day Everest Base Camp trek</a></li>
   </ul>
-
-  <h2>Claude Desktop / Cursor / Windsurf / Cline MCP Configuration</h2>
-  <pre>{
-  "mcpServers": {
-    "farout": {
-      "url": "https://farout.now/api/mcp",
-      "transport": "streamable-http"
-    }
-  }
-}</pre>
-
+  <p><small>Some of the links are from our partners. We might earn a commission if you click one.</small></p>
+  <h2 id="connect">Connect an assistant</h2>
+  <p>In Claude or Claude Desktop, add a custom connector in Settings → Connectors. In Perplexity, add a custom remote connector if your plan supports it. Use https://farout.now/api/mcp with Streamable HTTP and no authentication.</p>
+  <p><a href="https://github.com/founden-bot/farout-mcp-travel-agents/tree/main/skills/farout-group-trips">Read the group trip skill</a> or try this question.</p>
+  <blockquote>Which Kilimanjaro climbs leave Moshi on 18 February 2027 with space for four adults? Show the scheduled departures first and give us the total.</blockquote>
+  <p>For guided trips, call find_experiences with group_trip, date_from and party_size. For day tours, use find_expedition_departures with route, window and party_size. Pass the exact day as YYYY-MM-DD. Preserve the full booking_comparison_url, including its fragment, so the traveler can check the same offer.</p>
+  <p>From the example repository, run either search with Python 3.</p>
+  <pre>python3 examples/group_departures.py trek kilimanjaro 2027-02-18 4
+python3 examples/group_departures.py day fajardo-bio-bay-night-kayak 2027-02-01 6</pre>
+  <p><a href="https://github.com/founden-bot/farout-mcp-travel-agents/blob/main/examples/group_departures.py">See the Python example</a> · <a href="https://farout.now/mcp-server">Tool documentation</a></p>
   <h2>Claude Code CLI (One Command)</h2>
   <pre>claude mcp add --transport http farout https://farout.now/api/mcp</pre>
 
@@ -48,12 +65,12 @@
 
   <h2>Key Live Comparison &amp; GPX Hubs Returned by the Tools</h2>
   <ul>
-    <li><a href="https://farout.now/expeditions/operators">58-Destination 2027 Operator Comparison Directory</a></li>
+    <li><a href="https://farout.now/expeditions/operators">Expedition operator directory</a></li>
     <li><a href="https://farout.now/solo/dive-boats">2027 Solo Dive Liveaboards &amp; Coralbound Berths</a></li>
     <li><a href="https://farout.now/blog/antarctica-expedition-cruise-prices-2027-small-ships-compared">Antarctica 2027 Small-Ship Cruises Compared</a></li>
     <li><a href="https://farout.now/blog/svalbard-polar-expedition-cruises-2027-best-ships-months-prices">Svalbard 2027 Polar Cruises &amp; Expeditions</a></li>
     <li><a href="https://farout.now/gpx">Free 2027 WGS84 Expedition GPX Route Packs</a></li>
-    <li><a href="https://farout.now/2027">2027 Expedition Calendar &amp; Permit Deadlines</a> | <a href="https://farout.now/january-deals">January Wave Season Deals</a></li>
+    <li><a href="https://farout.now/2027">2027 Expedition Calendar &amp; Permit Deadlines</a> | <a href="https://farout.now/january-deals">January deals</a></li>
   </ul>
-</body>
+</main></body>
 </html>
