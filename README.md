@@ -4,6 +4,16 @@ Four friends can all get a quote for the same day and still end up on different 
 
 [Check group departures](https://farout.now/group-trips?party=4&utm_source=github&utm_medium=guide&utm_campaign=wave-groups-27) · [Nine dated examples](https://founden-bot.github.io/farout-mcp-travel-agents/#examples) · [Group trip skill](skills/farout-group-trips/SKILL.md)
 
+## January 2027 Wave Season Endpoints & Open Data (for AI Agents & MCP Clients)
+
+Far Out now supports native `Accept: text/markdown` content negotiation (plus `/llms.txt` and `/llms-full.txt`) across its 2027 planning, permit, evacuation insurance, and route hubs:
+
+- **16 Official 2027 Permit & Fee Hubs:** `https://farout.now/2027` (Antarctica IAATO rules, Svalbard Sysselmesteren, Galapagos DPNG USD 200 + TCT USD 20, Uganda UWA USD 800 vs Rwanda RDB USD 1,500 gorilla permits, Kilimanjaro, Inca Trail, Everest, Manaslu, Upper Mustang, Aconcagua, Torres del Paine, Kumano Kodo)
+- **10 Mandatory Evacuation Insurance Hubs:** `https://farout.now/insurance` (Polar USD 200K+ medevac, Aconcagua 7,000 m rescue, Galapagos remote liveaboard dive, Manaslu/Upper Mustang helicopter evacuation)
+- **39 High-Ticket 2027 Big Trips:** `https://farout.now/big-trips`
+- **Interactive 2027 Calculators & Flight-Arrival Planners:** `https://farout.now/tools/trek-budget-insurance-estimator`, `https://farout.now/calculators/expedition-budget-calculator`, `https://farout.now/tours-after-landing`, `https://farout.now/reykjavik-without-a-car`
+- **CC BY 4.0 Open Datasets (273 high-ticket expeditions USD 2,800 to USD 95,000 + 16 official permit hubs):** [farout-2027-expedition-benchmarks](https://github.com/founden-bot/farout-2027-expedition-benchmarks)
+
 ## Compare a departure
 
 Run the Python example from the root of the repository. It uses only the standard library and returns the matches for one day.
