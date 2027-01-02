@@ -77,3 +77,8 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## License
 Dataset and client configs in this repository are released under CC BY 4.0 with attribution to [Far Out](https://farout.now).
+
+### Open 2027 Expedition Benchmarks (CC BY 4.0, Updated 2 January 2027)
+- **Complete 2027 AI Reference (16 permit corridors, 10 evacuation insurance hubs, 137 multi-operator routes):** https://github.com/founden-bot/farout-2027-expedition-benchmarks/blob/main/2027-wave-season-ai-reference.md
+- **Zenodo Permanent Archive (CC BY 4.0):** https://zenodo.org/records/25889439 (`DOI: 10.5281/zenodo.25889439`)
+
